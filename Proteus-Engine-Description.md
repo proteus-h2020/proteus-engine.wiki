@@ -4,8 +4,7 @@ You can build Proteus-Engine similar to Apache Flink:
 
 ```cd proteus-engine```
 
-```mvn clean install -DskipTests
-```
+```mvn clean install -DskipTests```
 
 ## Hybrid Computation
 
